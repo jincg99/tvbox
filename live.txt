@@ -1338,7 +1338,7 @@ EBS English,https://ebsonair.ebs.co.kr/plus3familypc/familypc1m/playlist.m3u8
 凤凰香港,http://jy.bhzz.today:2026/YY1/WMHS.php?id=3e1c841a88936f25&t=1067366677706926791&line=2&token=xxx
 TVB无线新闻,http://74.91.26.218:82/live/inews.m3u8
 TVB翡翠,http://120.198.95.220:9901/tsfile/live/1004_1.m3u8?key=txiptv
-TVB明珠,http://8.218.84.3:8885/live/NlAhgdR475_p9pHeKE1G1rILoVl18Qqe36jUsiWqY5S26LQzNA-82o0LSiNo13OG6N_9Sxh8KQOfU_hyixKd9p3RIjy9Vegh_fQh33K2M2NZraQQ1HZdgnhMv-nAGJ-d4MbxOxzqnvZPnAic8L4i1ZYyIUsjL0Mb_JYCTfOEeYG4a4ZmNxH1PapVrrrSAMArc5rJg-WYPBvhMY1MKjlc6-X5SNSqoDF5Tup-0St4sKsbOeHdQlunrOCJHDiDSYN2nf8xW_Lta052t6RMBoKETw.m3u8?u=1757123819
+TVB明珠,http://116.77.33.98:44330/tsfile/live/1009_1.m3u8?key=txiptv&playlive=0&authid=0
 TVBS亚洲,http://38.64.72.148/hls/modn/list/4005/chunklist1.m3u8?
 台视新闻,http://38.64.72.148:80/hls/modn/list/4013/chunklist0.m3u8?
 中视新闻,http://38.64.72.148/hls/modn/list/4010/playlist.m3u8
